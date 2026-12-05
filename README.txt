@@ -1,0 +1,2 @@
+IRONSPAN TECHNOLOGIES — website prototype v1.01 — includes handrail and stair detailing
+Open index.html in a browser. All graphics, styles and scripts are embedded; no dependencies or external requests. The quote form generates a local text file only. Before publication: clear brand name, confirm services and product claims, add contact details, configure secure form delivery and privacy notice, choose hosting/domain, and test on target browsers. No company or employer materials are included. Concept graphics are original SVG diagrams, not actual project portfolio evidence.
